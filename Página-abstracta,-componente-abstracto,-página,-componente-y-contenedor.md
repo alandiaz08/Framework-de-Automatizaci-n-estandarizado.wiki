@@ -18,10 +18,6 @@ en todas las páginas y componentes sin necesidad de crear un objeto.
 
 Por ejemplo, en la siguiente página, los botones de cerrar y volver son comunes en todas las páginas del modal de reserva, lo cual se implementa en la clase padre AbstractBookingModal.
 
-<p align="center">
-<img src="images/AbstractBookingModal.png" width="500px" height="750px"/>
-</p>
-
 * ## Páginas
 
 Una página es una parte de una aplicación web que contiene toda la información y elementos necesarios relacionados con la funcionalidad que sirve. Por ejemplo, una página de inicio de sesión ayuda al usuario a iniciar sesión en la aplicación y por lo tanto tiene cuadros de texto para el nombre de usuario, la contraseña y un botón para iniciar sesión que dirige a la página de usuario registrado.
@@ -35,9 +31,6 @@ En WNG, algunos ejemplos de páginas son:
 
 Los componentes son la parte funcional real de una página. Se puede realizar una acción específica sobre ellos y se pueden reutilizar en diferentes páginas. Ejemplo, searchComponent que permite al usuario buscar un restaurante específico y ciudad, está presente tanto en homePage como en SearchPage.
 
-![SearchComponent](images/SearchComponent.png)
-
-![SearchComponent2](images/SearchComponent2.png)
 
 
 * ## Contenedores
@@ -47,12 +40,6 @@ Los contenedores se pueden definir como una caja que contiene los componentes de
 ![container](images/ContainerExample.png)
 
 Una página puede tener múltiples componentes y cada componente se inicializa con un contenedor. El propósito principal de dividir una página en componentes es hacer que el código sea legible, mantenible y reutilizable.
-
-* ### Ejemplo  
-
-![searchPage](images/searchPageExample.png)
-
-En WNG, el propósito principal de SearchPage es mostrar los resultados de búsqueda. Podemos acceder directamente a los elementos de la página como Mapas, Resultados de búsqueda y especificar la fecha, hora y el número de personas. Pero si lo hacemos, el código estará mal organizado y no habrá modularidad. Sería difícil modificar o actualizar los elementos si hay un cambio.
 
 La mejor práctica es dividir la página entera en Header, Google Maps, DHP, searchComponent y footer, lo que los convierte en módulos independientes que realizan cada uno una acción específica. Cada componente debe ser inicializado en una página lo que nos permite usar los métodos y localizadores definidos dentro de ellos.
 
